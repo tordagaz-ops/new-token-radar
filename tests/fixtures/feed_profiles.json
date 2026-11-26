@@ -1,0 +1,188 @@
+[
+ {
+  "description": "Run AI jobs on your idle GPU. Get paid in stocks. Open 24/7 on Robinhood Chain.",
+  "url": "https://dexscreener.com/robinhood/0xe555ab61a97ec9eaf308e3870113fd33d8afbdb5",
+  "icon": "https://cdn.dexscreener.com/cms/images/WzJzdho70IJC5yIy?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "0xe555ab61a97ec9eaf308e3870113fd33d8afbdb5",
+  "links": [
+   {
+    "url": "https://www.stockgpu.app/",
+    "label": "Website"
+   },
+   {
+    "url": "https://x.com/StockGPU_",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "robinhood"
+ },
+ {
+  "description": "",
+  "url": "https://dexscreener.com/solana/g5tyzege2ywcezu8wku5kgronpgty2gt4utrxfjq9fyb",
+  "icon": "https://cdn.dexscreener.com/cms/images/7xKc_2Y3b81n5lO-?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "G5tyzeGe2ywceZu8wKu5KgroNpGty2gT4uTRxfjq9fyB",
+  "links": [
+   {
+    "url": "https://axiom.trade/pulse?chains=sol&pulseChains=sol&trackerChains=sol&discoverChains=sol",
+    "label": "Website"
+   },
+   {
+    "url": "https://x.com/Interior/status/2125999337247248445",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "description": "GROK confirms its Shiba mascot is named Kuro, drawing inspiration from Elon’s iconic",
+  "url": "https://dexscreener.com/solana/auvqxjszt937unfv6scnca1zwwqztjnsq3lfqtv4pump",
+  "icon": "https://cdn.dexscreener.com/cms/images/GOz9eHenp5nP5t5w?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "AuVQxjSZt937unfV6ScNca1ZwwqZtjNSq3LfQtv4pump",
+  "links": [
+   {
+    "url": "https://x.com/WhaleInsider/status/2125984923387674791",
+    "label": "Website"
+   },
+   {
+    "url": "https://x.com/grok/status/2125979845465170266",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "description": "It's time to accelerate privacy\n\np/acc",
+  "url": "https://dexscreener.com/solana/3rkzuvj17tpcfrwyatmcaltv6lwgalzqjiszdcwpen49",
+  "icon": "https://cdn.dexscreener.com/cms/images/wY_dKuN0Sihf90KE?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "3RkzUvj17tpcFrWYatMCALtv6LWgALZqJiszDCwpen49",
+  "links": [
+   {
+    "url": "https://x.com/PaccOnRins",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "description": "",
+  "url": "https://dexscreener.com/solana/atmzqtxvhzn7yk7a2yodsmqhxgft4jtpyxd5frmy5v2t",
+  "icon": "https://cdn.dexscreener.com/cms/images/5UaQQ_Gd5qrfp1X4?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "AtmZQTxVHZN7yk7a2yodSmQhXgFT4jTPYXd5FrmY5v2t",
+  "links": [
+   {
+    "url": "https://x.com/WhiteHouse/status/2125998189425631239",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "url": "https://dexscreener.com/solana/7sxuap7q4uoajfbw3ensq6qta2kwggosffwoextjpump",
+  "icon": "https://cdn.dexscreener.com/cms/images/Vq2Eoh8ym2SZlWqA?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "7sxuap7Q4uoAJFBW3ensq6QTa2KwgGosfFwoeXtJpump",
+  "links": [
+   {
+    "url": "https://x.com/kuromascot",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "description": "",
+  "url": "https://dexscreener.com/solana/8lbbweseq5myfamxhxhtz295rbvdigqsj2icyex5pump",
+  "icon": "https://cdn.dexscreener.com/cms/images/RQ3krWJhYbv4cGvX?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "8LbBWesEQ5myfamxhxHtZ295RbvDigqSj2iCYex5pump",
+  "links": [
+   {
+    "url": "https://x.com/i/status/2125984923387674791",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "description": "Rheilon is a shared stock account for you and your friends where up to 10 people pool their money and pitch trades in stocks like NVDA or TSLA and nothing gets bought until the crew signs and anyone can leave with their share whenever they want",
+  "url": "https://dexscreener.com/robinhood/0xe1a8ea885047572986f80019b1196d6088dc555e",
+  "icon": "https://cdn.dexscreener.com/cms/images/6Y-kNIrk8jn1bJpI?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "0xe1a8ea885047572986f80019b1196d6088dc555e",
+  "links": [
+   {
+    "url": "https://rheilon.com/",
+    "label": "Website"
+   },
+   {
+    "url": "https://rheilon.com/docs",
+    "label": "Docs"
+   },
+   {
+    "url": "https://github.com/rheilonfinance/rheilon-contracts",
+    "label": "Github"
+   },
+   {
+    "url": "https://x.com/rheilonfinance",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "robinhood"
+ },
+ {
+  "description": "The brother of Shiba Inu",
+  "url": "https://dexscreener.com/solana/aay6xtqzyyaxq4fv8r8acconnmsgjg9zrzs341hupump",
+  "icon": "https://cdn.dexscreener.com/cms/images/eIn1J8HmS5_yLDLh?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "AaY6XtQZYYaxQ4fV8R8acConnMsgjg9zrZs341HUpump",
+  "links": [
+   {
+    "url": "https://kuroshiba.fun",
+    "label": "Website"
+   },
+   {
+    "url": "https://x.com/KuroShibaMemeX",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "url": "https://dexscreener.com/solana/he6jcxsh1txq3impbmi9ke9jaim4tpq3ueg6k9bzpump",
+  "icon": "https://cdn.dexscreener.com/cms/images/OYKP11LAzdXZ8yWu?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "He6jCxsh1Txq3iMPbmi9ke9JAim4tpQ3uEG6k9bzpump",
+  "links": [
+   {
+    "url": "https://x.com/hegotgems/status/2125819354528850244?a=F_5_xQB5FMwUh2lJXZE&s=46",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "description": "",
+  "url": "https://dexscreener.com/solana/6rgkggqe7frfitsneiyxm4y7rpfr7m35ag4clqxdgmf3",
+  "icon": "https://cdn.dexscreener.com/cms/images/tRNHxkmyAxZvJy5o?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "6rgKgGQE7frFitSnEiYxM4Y7RPFR7m35Ag4cLQxdgMf3",
+  "links": [
+   {
+    "url": "https://x.com/grok/status/2125995478076551280",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ },
+ {
+  "description": "The meme treasury is loading.",
+  "url": "https://dexscreener.com/solana/57scz82fws5dfs7fn9nshtu5mkb3w1dqhmpuucpvpump",
+  "icon": "https://cdn.dexscreener.com/cms/images/2gH9VE-YHxUNMVx5?width=64&height=64&fit=crop&quality=95&format=auto",
+  "tokenAddress": "57sCZ82FwS5Dfs7FN9nshtU5Mkb3w1dqhmPUuCPvpump",
+  "links": [
+   {
+    "url": "https://mstrmemesol.site/",
+    "label": "Website"
+   },
+   {
+    "url": "https://x.com/mstrmemesol",
+    "type": "twitter"
+   }
+  ],
+  "chainId": "solana"
+ }
+]

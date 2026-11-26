@@ -1,0 +1,61 @@
+{
+ "code": 1,
+ "message": "OK",
+ "result": {
+  "0xef411ab8a5de94d1d25e1086785cd69535eee427": {
+   "anti_whale_modifiable": "0",
+   "buy_tax": "0",
+   "can_take_back_ownership": "0",
+   "cannot_buy": "0",
+   "cannot_sell_all": "0",
+   "creator_address": "0x68d41bdc97c999af8866263a8d35c9e1cdb2f6d6",
+   "creator_balance": "24384385",
+   "creator_percent": "0.024384",
+   "dex": [
+    {
+     "liquidity_type": "UniV2",
+     "name": "UniswapV2",
+     "liquidity": "2371.82468678",
+     "pool_fee": "0.0030",
+     "pair": "0x74c7ec00a05f9ee6ae0253685a069e8b8a1da348"
+    }
+   ],
+   "external_call": "1",
+   "hidden_owner": "0",
+   "holder_count": "1",
+   "holders": [
+    {
+     "address": "0x68d41bdc97c999af8866263a8d35c9e1cdb2f6d6",
+     "tag": "",
+     "is_contract": 0,
+     "balance": "1000000000",
+     "percent": "1.000000000000000000",
+     "is_locked": 0
+    }
+   ],
+   "honeypot_with_same_creator": "0",
+   "is_anti_whale": "1",
+   "is_blacklisted": "1",
+   "is_honeypot": "0",
+   "is_in_dex": "1",
+   "is_mintable": "0",
+   "is_open_source": "1",
+   "is_proxy": "0",
+   "is_whitelisted": "1",
+   "owner_address": "0x0000000000000000000000000000000000000000",
+   "owner_balance": "0",
+   "owner_change_balance": "0",
+   "owner_percent": "0.0",
+   "personal_slippage_modifiable": "0",
+   "selfdestruct": "0",
+   "sell_tax": "0",
+   "slippage_modifiable": "0",
+   "token_name": "Marvin The Martian",
+   "token_symbol": "MARVIN",
+   "total_supply": "1000000000",
+   "trading_cooldown": "0",
+   "transfer_pausable": "0",
+   "transfer_tax": "0"
+  }
+ }
+}
