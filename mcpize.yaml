@@ -6,6 +6,7 @@ runtime: python
 entry: mcp_new_token_radar.server:main
 build:
   install: pip install .
+  command: python -m compileall -q src
 startCommand:
   type: stdio
   command: python
