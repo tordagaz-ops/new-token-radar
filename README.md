@@ -109,6 +109,35 @@ docker run -i --rm new-token-radar
 `MCP_LOCALE` takes `en`, `es` or `ru` and changes the language of tool titles, descriptions and
 every message, including the ones inside payloads. Defaults to `en`.
 
+
+## Deploy to Render (free)
+
+The repository ships a `render.yaml` Blueprint, so the server runs on a public
+HTTPS URL with no API key, no card and no Docker step.
+
+1. Open the Render dashboard and press **New -> Blueprint**
+   (<https://dashboard.render.com/blueprints>).
+2. Connect GitHub and give Render access to this repository.
+3. Select the repository and press **Apply**. Render reads `render.yaml`:
+   build `pip install .`, start `python -m mcp_new_token_radar`, health check `/health`.
+4. When the first build finishes (2-4 minutes), open the URL Render shows:
+   `https://new-token-radar.onrender.com`.
+
+That page is the human view of the server: it lists every tool. The MCP endpoint is
+`https://new-token-radar.onrender.com/mcp` (Streamable HTTP), so a client entry looks like:
+
+```json
+{"mcpServers": {"new-token-radar": {"url": "https://new-token-radar.onrender.com/mcp"}}}
+```
+
+`curl https://new-token-radar.onrender.com/health` answers with the tool count, which is the
+quickest way to prove the deployment is alive.
+
+Free-plan notes: the instance sleeps after 15 minutes without traffic, so the next
+request takes about 50 seconds; 512 MB is enough for this server. If you rename the
+service or attach a domain, also update `MCP_PUBLIC_HOST` in `render.yaml`, or the
+Host check answers `421`.
+
 ## Calling it
 
 `new_tokens` with no arguments reads the feed and returns ten rows. The summary line is the part

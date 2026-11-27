@@ -1,0 +1,26 @@
+# Render Blueprint for new-token-radar.
+#
+# Render reads this file when you create a Blueprint from the repository
+# (Dashboard -> New -> Blueprint). Nothing here is secret: the MCP server reads
+# only public DEX feed endpoints, so it is deployable by anyone who can read the repo.
+services:
+  - type: web
+    name: new-token-radar
+    runtime: python
+    plan: free
+    region: frankfurt
+    branch: main
+    buildCommand: pip install .
+    startCommand: python -m mcp_new_token_radar
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: MCP_TRANSPORT
+        value: http
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      # The public hostname the MCP endpoint answers on. Render also exports
+      # RENDER_EXTERNAL_HOSTNAME (accepted too), this makes the expected name
+      # explicit -- and survives a rename only if both agree.
+      - key: MCP_PUBLIC_HOST
+        value: new-token-radar.onrender.com
