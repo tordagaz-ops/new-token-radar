@@ -13,21 +13,5 @@ startCommand:
   args:
   - -m
   - mcp_new_token_radar
-pricing:
-  protocol: x402
-  network: base
-  recipient: '0x832e9e0FC60c35A07cf80846A9eD27aa7cb4F637'
-  asset: usdc
-  tools:
-  - name: new_tokens
-    price: '0.03'
-    description: The newest tokens the public feed shows, priced, age-checked and safety-flagged.
-  - name: token_report
-    price: '0.02'
-    description: 'One contract in full: every pool, its age and depth, and the safety findings.'
-  - name: radar_summary
-    price: '0.02'
-    description: 'What the feed really contained: counts, medians and verdict tallies.'
-  - name: list_chains
-    price: '0.01'
-    description: Which chains we can name, and which of them can be safety-checked.
+# Free to use, no payment required. Donations (USDC or ETH on Base):
+# 0x832e9e0FC60c35A07cf80846A9eD27aa7cb4F637
